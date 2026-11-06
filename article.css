@@ -314,7 +314,7 @@ h1 {
 
 .site-footer {
   display: grid;
-  grid-template-columns: 1fr auto auto;
+  grid-template-columns: 1fr auto auto auto;
   gap: 2rem;
   align-items: center;
   padding: 2rem 0 3rem;
@@ -328,6 +328,15 @@ h1 {
 .site-footer p { margin: 0; }
 
 .footer-mark { color: var(--chalk); font: 400 1.1rem/1 var(--type); text-decoration: none; text-transform: none; }
+.site-updates a {
+  color: var(--chalk);
+  font-weight: 800;
+  text-decoration-color: var(--red-bright);
+  text-decoration-thickness: 1px;
+  text-underline-offset: .35rem;
+}
+.site-updates a:hover { color: var(--red-bright); }
+.site-updates a:focus-visible { outline: 2px solid var(--red-bright); outline-offset: 5px; }
 
 .ai-writing-note {
   grid-column: 1 / -1;
