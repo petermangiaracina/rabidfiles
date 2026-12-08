@@ -397,6 +397,7 @@ h2 {
 .file-card-image {
   display: block;
   width: 100%;
+  height: auto;
   aspect-ratio: 3 / 2;
   margin: 1.35rem 0 1.45rem;
   border: 1px solid rgba(46,35,20,.35);
@@ -571,7 +572,8 @@ footer p { margin: 0; }
   .manifesto { padding: 2.5rem 1.5rem; }
   .files-section { padding: 7rem 0 5.5rem; }
   .section-heading { grid-template-columns: 1fr; }
-  .file-grid { grid-template-columns: 1fr; }
+  .file-grid { grid-template-columns: minmax(0, 1fr); }
+  .file-card-image { aspect-ratio: auto; object-fit: contain; }
   .file-card { min-height: 360px; padding-inline: 1.5rem; }
   .sample-mark { right: 1.3rem; }
   .departments { padding: 5.5rem 0 7rem; }
@@ -666,8 +668,11 @@ footer p { margin: 0; }
   border: 0;
 }
 @media (max-width: 680px) {
+  .archive-home .file-card { height: auto; }
   .archive-home .file-card-image,
   .archive-home .file-card .rome-card-image,
-  .archive-home .file-card-no-image { height: 250px; min-height: 250px; max-height: 250px; }
-  .archive-home .file-card { height: 610px; }
+  .archive-home .file-card-no-image { height: auto; min-height: 0; max-height: none; }
+  .archive-home .file-card-image { object-fit: contain; }
+  .archive-home .file-card .rome-card-image { width: min(100%, 133px); margin-inline: auto; }
+  .archive-home .file-card-no-image { aspect-ratio: 3 / 2; }
 }
