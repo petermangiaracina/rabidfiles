@@ -667,7 +667,7 @@ footer p { margin: 0; }
   object-position: center;
   border: 0;
 }
-@media (max-width: 680px) {
+@media (max-width: 1000px) {
   .archive-home .file-card { height: auto; }
   .archive-home .file-card-image,
   .archive-home .file-card .rome-card-image,
@@ -675,4 +675,21 @@ footer p { margin: 0; }
   .archive-home .file-card-image { object-fit: contain; }
   .archive-home .file-card .rome-card-image { width: min(100%, 133px); margin-inline: auto; }
   .archive-home .file-card-no-image { aspect-ratio: 3 / 2; }
+}
+
+@media (max-width: 850px) {
+  .archive-home .hero-photo { max-width: calc(100% - 12px); }
+  .archive-home .evidence-tag { right: 0; }
+}
+@media (max-width: 680px) {
+  .archive-home .hero h1 {
+    max-width: 100%;
+    font-size: clamp(2.4rem, 11vw, 3.7rem);
+    overflow-wrap: anywhere;
+  }
+  .file-grid .file-card .odds-card-image {
+    height: auto;
+    aspect-ratio: auto;
+    object-fit: contain;
+  }
 }
